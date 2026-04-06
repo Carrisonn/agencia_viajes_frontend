@@ -1,0 +1,21 @@
+.hero {
+  background-image: url(/images/superior.jpg);
+  height: 100vh;
+  background-size: cover;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  justify-content: center;
+
+  h1 {
+    color: var(--color-white);
+    margin: 0;
+  }
+
+  p {
+    font-family: 'Covered By Your Grace', cursive;
+    font-size: 8rem;
+    line-height: .8;
+    color: #ffffff80;
+  }
+}

@@ -1,0 +1,35 @@
+.discount_wrapper {
+  height: 400px;
+  background: linear-gradient(rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.5) 100%), url(/images/cupon.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: .5rem;
+}
+
+.discount_info {
+  width: min(90%, 80rem);
+  height: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  h3 {
+    text-shadow: 1px 1px 2px black;
+  }
+
+  p {
+    font-family: 'Staatliches';
+    color: var(--color-white);
+    text-shadow: 1px 1px 2px black;
+  }
+
+  p:first-of-type {
+    font-size: 3rem;
+  }
+
+  p:last-of-type {
+    font-size: 3rem;
+    color: var(--color-primary);
+  }
+}

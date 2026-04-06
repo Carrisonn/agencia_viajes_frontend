@@ -1,0 +1,20 @@
+import { useRouter } from '../hooks/useRouter.jsx'
+
+export function Link({ href, children, ...restOfProps }) {
+  const { navigateTo } = useRouter()
+
+  const handleClick = event => {
+    event.preventDefault()
+    navigateTo(href)
+  }
+
+  return (
+    <a
+      href={href}
+      onClick={handleClick}
+      {...restOfProps}
+    >
+      {children}
+    </a>
+  )
+}

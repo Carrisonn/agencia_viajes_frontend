@@ -1,0 +1,26 @@
+.testimonial_card {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  justify-content: space-between;
+
+  p::before {
+    content: '';
+    background-image: url(/images/quote.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 40px;
+    height: 40px;
+    width: 40px;
+    display: block;
+  }
+
+  small {
+    text-align: right;
+    color: var(--btn-color);
+
+    &::before {
+      content: '\2014\00A0';
+    }
+  }
+}

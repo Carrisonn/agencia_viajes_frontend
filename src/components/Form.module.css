@@ -1,0 +1,33 @@
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.form_field {
+  width: calc(100% - 30rem);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+
+  label {
+    font-size: var(--text-size);
+  }
+
+  input,
+  textarea {
+    padding: 1rem;
+    font-size: var(--text-size);
+    border: var(--border);
+    border-radius: .5rem;
+    transition: box-shadow .2s ease-in-out;
+    font-family: inherit;
+
+    &:focus {
+      outline: none;
+      box-shadow: 0 0 5px 0 var(--color-primary);
+    }
+  }
+}

@@ -1,0 +1,13 @@
+.travel_card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  p {
+    line-height: 1.5;
+  }
+
+  a {
+    font-family: 'Open Sans', sans-serif;
+  }
+}
